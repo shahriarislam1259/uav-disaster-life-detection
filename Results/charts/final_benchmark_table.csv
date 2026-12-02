@@ -1,0 +1,16 @@
+Module,Split,Accuracy,Precision,Recall,F1,mAP50 / IoU / AUC,FPS
+YOLO11n (HERIDAL 640px),HERIDAL-Val,-,0.6637,0.6259,0.6442,mAP50: 0.6227 | mAP95: 0.2559,91.55
+YOLO11n (HERIDAL 640px),HERIDAL-Test,-,0.6067,0.5163,0.5579,mAP50: 0.4852 | mAP95: 0.1901,91.55
+YOLO11n (HERIDAL 1024px - Upgraded),HERIDAL-Val,-,0.7611,0.642,0.6965,mAP50: 0.6959 | mAP95: 0.3219,43.25
+YOLO11n (HERIDAL 1024px - Upgraded),HERIDAL-Test,-,0.6303,0.543,0.5834,mAP50: 0.5307 | mAP95: 0.2285,43.25
+RescueNet Disaster Encoder (4-Hazard),RescueNet-Val,-,-,-,0.7744,Macro-F1 (4 Hazards),-
+YOLO11n + ByteTrack (ResQ-UAV),Clean,-,0.8349,0.3862,0.5281,IoU: 0.7412,14.08
+YOLO11n + ByteTrack (ResQ-UAV),Corrupted,-,0.8637,0.1998,0.3246,IoU: 0.7296,18.3
+TimeSformer (Spatio-Temporal Only),Clean,0.7576,0.75,0.9,0.8182,AUC: 0.8327,51.24
+TimeSformer (Spatio-Temporal Only),Corrupted,0.8182,0.875,0.875,0.875,AUC: 0.845,51.24
+Qwen2.5-VL-3B (Zero-Shot VLM Only),Clean,0.7879,0.75,0.975,0.8478,-,0.43
+Qwen2.5-VL-3B (Zero-Shot VLM Only),Corrupted,0.7273,0.8049,0.825,0.8148,-,0.43
+Proposed Residual Cross-Attn + MC (All),Clean,0.7879,0.7708,0.925,0.8409,AUC: 0.9115 | Brier: 0.1697,462.39
+Proposed Residual Cross-Attn + MC (All),Corrupted,0.8,0.8718,0.85,0.8608,AUC: 0.855 | Brier: 0.1584,763.28
+Proposed Fusion + Uncertainty Filter (High-Conf),Clean,-,-,-,0.9796,Std: 0.0313 | Ent: 0.2399,462.39
+Proposed Fusion + Uncertainty Filter (High-Conf),Corrupted,-,-,-,0.9333,Std: 0.039 | Ent: 0.2768,763.28
